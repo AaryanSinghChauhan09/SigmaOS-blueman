@@ -1,6 +1,6 @@
 ---
 name: sigmaos-blueman-maintenance
-description: Maintain SigmaOS-blueman (system): Bluetooth manager for SigmaOS
+description: "Maintain SigmaOS-blueman (system): Bluetooth manager for SigmaOS"
 ---
 
 # SigmaOS-blueman Maintenance & Parity Skill
