@@ -1,10 +1,12 @@
-// Integration test for SigmaOS-blueman
-// Verifies the crate builds and links as a dependency.
-#![allow(unused_imports)]
+// SPDX-License-Identifier: GPL-3.0-or-later
+#![forbid(unsafe_code)]
 
-use sigmaos_blueman as _;
+use sigmaos_blueman::is_valid_address;
 
 #[test]
-fn crate_links_and_runs() {
-    assert_eq!(2 + 2, 4);
+fn bluetooth_mac_validation_accepts_valid_and_rejects_bad() {
+    // Arrange & Act & Assert
+    assert!(is_valid_address("AA:BB:CC:DD:EE:FF"));
+    assert!(!is_valid_address("ZZ:BB:CC:DD:EE:FF"));
+    assert!(!is_valid_address("short"));
 }
