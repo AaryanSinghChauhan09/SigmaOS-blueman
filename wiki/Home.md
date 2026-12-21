@@ -4,7 +4,7 @@ Bluetooth manager for SigmaOS
 
 ## Overview
 
-`SigmaOS-blueman` is a SigmaOS component repository. It follows the fleet-wide
+`SigmaOS-blueman` — Bluetooth manager for SigmaOS. It follows the fleet-wide
 engineering principles: single responsibility, fail-fast errors, secure
 defaults, AAA-tested code, and SigmaOS identity only.
 
