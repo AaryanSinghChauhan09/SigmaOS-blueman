@@ -4,7 +4,7 @@ Bluetooth manager for SigmaOS
 
 ## Component contract
 
-- **Provides:** component
+- **Provides:** `sigmaos-blueman`
 - **Depends on:** SigmaOS-system
 - **Maturity:** Implemented
 - **Language:** rust
